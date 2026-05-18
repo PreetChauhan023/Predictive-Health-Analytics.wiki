@@ -1,4 +1,4 @@
-# Predictive Health Analytics — Wiki
+# Predictive Health Analytics
 
 Welcome to the official documentation for the **Predictive Health Analytics** system — an AI-powered platform for personalized disease risk scoring, outbreak forecasting, and lab report interpretation.
 
