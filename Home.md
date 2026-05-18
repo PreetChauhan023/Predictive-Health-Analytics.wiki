@@ -2,7 +2,7 @@
 
 Welcome to the official documentation for the **Predictive Health Analytics** system — an AI-powered platform for personalized disease risk scoring, outbreak forecasting, and lab report interpretation.
 
-**Live App:** [predictive-health-analytics.streamlit.app](https://preetchauhan023-predictive-health-analytics.streamlit.app)  
+**Live App:** [predictive-health-analytics.streamlit.app](https://predictive-health-analytics.streamlit.app/)  
 **GitHub:** [PreetChauhan023/Predictive-Health-Analytics](https://github.com/PreetChauhan023/Predictive-Health-Analytics)
 
 ---
