@@ -45,7 +45,7 @@ Welcome to the official documentation for the **Predictive Health Analytics** sy
 
 | Page | Description |
 |---|---|
-| [[Project Overview](https://claude.ai/chat/Project-Overview)](Project-Overview) | What the system does, problem statement, goals |
+| [[Project Overview](https://github.com/PreetChauhan023/Predictive-Health-Analytics/wiki/Project%E2%80%90Overview](Project-Overview) | What the system does, problem statement, goals |
 | [[System Architecture](https://claude.ai/chat/System-Architecture)](System-Architecture) | Folder structure, modules, data flow |
 | [[Features](https://claude.ai/chat/Features)](Features) | Detailed breakdown of every feature |
 | [[ML Models](https://claude.ai/chat/ML-Models)](ML-Models) | Algorithms used, training data, accuracy |
